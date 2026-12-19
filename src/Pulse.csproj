@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Pulse</PackageProjectUrl>
     <PackageId>Pulse</PackageId>
     <Description>Real-time bi-directional client updates on SignalR: tenant-scoped groups, tenant broadcast and targeted messaging, pluggable backplane.</Description>
+    <PackageTags>dotnet;csharp;signalr;realtime;websockets;multi-tenant</PackageTags>
     <RootNamespace>Pulse</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
