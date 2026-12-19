@@ -7,7 +7,7 @@ Use it to push live changes (an order updated, a notification, a dashboard tick)
 ## Install
 
 ```bash
-dotnet add package Pulse
+dotnet add package abderrelmsd.Pulse
 ```
 
 ## Quick start
